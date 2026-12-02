@@ -1,0 +1,14 @@
+{
+  "name": "Укладка",
+  "short_name": "Укладка",
+  "description": "Учёт лекарств и мед. изделий",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a2a33",
+  "theme_color": "#ef6a1f",
+  "lang": "ru",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
